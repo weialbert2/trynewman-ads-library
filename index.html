@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newman ApexDrive Pro — Top 30 Active Meta Ads</title>
+<style>
+:root { --bg:#0e1117; --card:#161b22; --line:#30363d; --text:#e6edf3; --muted:#7d8590; --accent:#58a6ff; --green:#3fb950; --gold:#d29922; --label:#f0b341; --red:#f85149; --purple:#bc8cff; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',sans-serif; line-height:1.5; }
+.head { padding:36px 24px 28px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#0d1117,#161b22); }
+.head .wrap { max-width:1400px; margin:0 auto; }
+.head h1 { margin:0 0 8px; font-size:30px; font-weight:800; letter-spacing:-0.02em; }
+.head .sub { color:var(--muted); font-size:14px; }
+.head .stats { margin-top:20px; display:flex; gap:24px; flex-wrap:wrap; }
+.head .stat b { color:var(--text); font-size:18px; font-weight:700; }
+.head .stat span { color:var(--muted); display:block; font-size:11px; text-transform:uppercase; letter-spacing:0.08em; margin-top:2px; }
+.head .legend { margin-top:14px; padding:12px 14px; background:#0d1117; border:1px solid var(--line); border-radius:8px; font-size:13px; color:var(--muted); }
+.head .legend strong { color:var(--label); }
+.filters { padding:18px 24px; border-bottom:1px solid var(--line); background:#0d1117; position:sticky; top:0; z-index:10; }
+.filters .wrap { max-width:1400px; margin:0 auto; display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+.filter-btn { background:transparent; color:var(--muted); border:1px solid var(--line); padding:7px 14px; border-radius:6px; font-size:13px; cursor:pointer; transition:all .15s; font-family:inherit; }
+.filter-btn:hover, .filter-btn.active { color:var(--text); border-color:var(--accent); background:rgba(88,166,255,0.08); }
+.filter-btn.long-form { border-color:var(--purple); color:var(--purple); }
+.filter-btn.long-form:hover, .filter-btn.long-form.active { background:rgba(188,140,255,0.12); color:#fff; }
+.sep { width:1px; height:24px; background:var(--line); margin:0 6px; }
+.grid { max-width:1400px; margin:0 auto; padding:28px 24px 60px; display:grid; grid-template-columns:repeat(auto-fill,minmax(440px,1fr)); gap:22px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; position:relative; }
+.card.long-form { border-color:var(--purple); box-shadow:0 0 0 1px rgba(188,140,255,0.2); }
+.card .num { position:absolute; top:10px; left:10px; background:rgba(0,0,0,0.8); color:#fff; padding:4px 9px; border-radius:6px; font-size:12px; font-weight:700; z-index:2; }
+.card .badge-top-right { position:absolute; top:10px; right:10px; z-index:2; padding:4px 9px; border-radius:6px; font-size:11px; font-weight:700; }
+.card .badge-top-right.video { background:#21262d; color:var(--gold); }
+.card .badge-top-right.image { background:#21262d; color:var(--accent); }
+.card .media { position:relative; aspect-ratio:1/1; background:#000; cursor:pointer; overflow:hidden; }
+.card .media img.thumb-img, .card .media img.creative-img { width:100%; height:100%; object-fit:cover; display:block; }
+.card .media video { width:100%; height:100%; object-fit:cover; display:none; }
+.card .media.playing img.thumb-img { display:none; }
+.card .media.playing video { display:block; }
+.card .play-icon { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); background:rgba(0,0,0,0.75); border-radius:50%; width:60px; height:60px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:24px; pointer-events:none; }
+.card.playing .play-icon { display:none; }
+.card .body { padding:16px 18px 18px; display:flex; flex-direction:column; gap:12px; flex:1; }
+.card .meta-row { display:flex; align-items:center; gap:8px; font-size:11.5px; flex-wrap:wrap; }
+.card .chip { padding:3px 8px; border-radius:4px; font-weight:600; }
+.card .chip.page { background:#21262d; color:var(--gold); }
+.card .chip.status { background:rgba(63,185,80,0.15); color:var(--green); }
+.card .chip.days { background:#21262d; color:var(--muted); }
+.card .chip.template-long { background:rgba(188,140,255,0.15); color:var(--purple); }
+.card .chip.template-2reasons { background:rgba(248,81,73,0.12); color:var(--red); }
+.card .chip.cta { background:#21262d; color:var(--text); font-weight:700; }
+.card .countries { font-size:10.5px; color:var(--muted); margin-left:auto; letter-spacing:0.05em; }
+.field { border-left:3px solid var(--label); padding-left:12px; }
+.field .field-label { font-size:10.5px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--label); margin-bottom:6px; display:flex; align-items:center; gap:8px; }
+.field .field-label .copy-btn { background:transparent; border:1px solid var(--line); color:var(--muted); padding:2px 8px; border-radius:4px; font-size:10px; cursor:pointer; font-weight:600; letter-spacing:0; text-transform:none; font-family:inherit; }
+.field .field-label .copy-btn:hover { color:var(--text); border-color:var(--accent); }
+.field .field-label .copy-btn.copied { color:var(--green); border-color:var(--green); }
+.field .field-value { color:var(--text); font-size:14px; line-height:1.55; }
+.field.headline { border-left-color:var(--gold); }
+.field.headline .field-value { font-weight:700; font-size:14.5px; color:#fff; }
+.field.description { border-left-color:var(--accent); }
+.field.description .field-value { font-size:13.5px; color:var(--accent); }
+.field.primary-text { border-left-color:var(--label); }
+.field.primary-text .field-value { color:#c9d1d9; font-size:13.5px; max-height:180px; overflow:hidden; position:relative; white-space:pre-wrap; }
+.field.primary-text .field-value.expanded { max-height:none; }
+.field.primary-text .field-value::after { content:''; position:absolute; bottom:0; left:0; right:0; height:50px; background:linear-gradient(to bottom,transparent,var(--card)); pointer-events:none; }
+.field.primary-text .field-value.expanded::after { display:none; }
+.field.primary-text .toggle-btn { color:var(--accent); font-size:12px; background:none; border:none; padding:4px 0 0; cursor:pointer; font-family:inherit; }
+.field.landing { border-left-color:#444; }
+.field.landing .field-value { font-size:11.5px; color:var(--accent); word-break:break-all; }
+.actions { display:flex; gap:8px; margin-top:6px; }
+.actions a { flex:1; text-align:center; padding:9px 12px; border-radius:6px; font-size:12.5px; font-weight:600; text-decoration:none; transition:all .15s; }
+.actions .view-landing { background:#21262d; color:var(--text); border:1px solid var(--line); }
+.actions .view-landing:hover { border-color:var(--accent); }
+.actions .open-fb-lib { background:var(--accent); color:#fff; }
+.actions .open-fb-lib:hover { background:#4493ec; }
+.empty { padding:60px 24px; text-align:center; color:var(--muted); }
+@media (max-width:700px) {
+  .head h1 { font-size:22px; }
+  .grid { grid-template-columns:1fr; padding:18px 14px; }
+  .head { padding:24px 16px 20px; }
+  .filters { padding:14px 16px; }
+}
+</style>
+</head>
+<body>
+
+<header class="head">
+  <div class="wrap">
+    <h1>Newman ApexDrive Pro — Top 30 Active Meta Ads</h1>
+    <div class="sub">Scraped via TrendTrack (zero Meta API calls = no ban risk) · Sorted by reach · All landing pages on <strong>trynewman.com</strong> · English only · 2026-05-25</div>
+    <div class="stats">
+      <div class="stat"><b>30</b><span>Active ads (English)</span></div>
+      <div class="stat"><b>18</b><span>Videos</span></div>
+      <div class="stat"><b>12</b><span>Images</span></div>
+      <div class="stat"><b>3</b><span>Unique copy templates</span></div>
+      <div class="stat"><b>5</b><span>Countries: US CA AU NZ</span></div>
+    </div>
+    <div class="legend">
+      <strong>⬛ How to use:</strong> click any thumbnail to play the video. Click <em>Copy</em> next to <strong style="color:var(--gold)">Headline</strong>, <strong style="color:var(--accent)">Description</strong>, or <strong style="color:var(--label)">Primary Text</strong> to copy that field. <strong style="color:var(--purple)">Purple-bordered cards</strong> use a non-standard long-form copy template (the rare unique creative angle).
+    </div>
+  </div>
+</header>
+
+<div class="filters">
+  <div class="wrap">
+    <button class="filter-btn active" data-f="all">All (30)</button>
+    <span class="sep"></span>
+    <button class="filter-btn" data-f="video">📹 Videos</button>
+    <button class="filter-btn" data-f="image">🖼️ Images</button>
+    <span class="sep"></span>
+    <button class="filter-btn long-form" data-f="long-form">★ Long-form (rare)</button>
+    <button class="filter-btn" data-f="2-reasons">"2 reasons" angle</button>
+    <button class="filter-btn" data-f="standard">Standard "go-to device"</button>
+    <span class="sep"></span>
+    <button class="filter-btn" data-f="longrunning">≥30 days running</button>
+  </div>
+</div>
+
+<main class="grid" id="grid"></main>
+
+<script>
+const ADS = [
+  {
+    "slug": "01-video-047150",
+    "n": "01",
+    "ad_id": "facebook_1645636420047150",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 8,
+    "start_date": "2026-05-16",
+    "countries": [
+      "US",
+      "CA",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "02-image-430903",
+    "n": "02",
+    "ad_id": "facebook_1473297474430903",
+    "page": "Newman - King Maker",
+    "kind": "image",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 32,
+    "start_date": "2026-04-22",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.jpg",
+    "has_thumbnail": false,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "03-image-679179",
+    "n": "03",
+    "ad_id": "facebook_1332134755679179",
+    "page": "Newman - King Maker",
+    "kind": "image",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "TRT. Peptides. Wave therapy. The men over 50 who are winning aren't doing one thing. They're doing all of it.\n\nIf you're already on testosterone replacement, if you're tracking biomarkers, if you know what BPC-157 does and why you take zinc picolinate instead of zinc oxide, this is for you.\n\nBecause there's a specific type of man who doesn't just take a pill and hope. He builds a protocol. He stacks interventions. He measures, adjusts, optimizes.\n\nAnd if you're that man, you already know the problem with erectile function isn't solved by one thing. It's vascular, hormonal, neurological, psychological. It's a system, and systems require system-level solutions.\n\nThis is about the stack that's actually working for men who've already tried everything else.\n\nThe optimizer's problem is different. It's not that you haven't tried solutions. It's that you've tried all of them and you're still troubleshooting.\n\nYou're on TRT. Dialed in. Total testosterone between 800 and 1200. Free T optimized. E2 managed. SHBG in range. You've spent months getting the protocol right.\n\nYou're taking the right supplements. Zinc, magnesium, vitamin D3, L-citrulline, L-arginine. You know the difference between citrulline and citrulline malate. You've read the studies on nitric oxide precursors.\n\nYou might be on peptides. BPC-157 for recovery. Ipamorelin for growth hormone. PT-141 for libido. You're not guessing. You're following research.\n\nYou exercise. You sleep. You manage stress. You've cut alcohol or limited it to once a week. You track everything: HRV, sleep scores, glucose, ketones if you're metabolically inclined.\n\nAnd yet, erectile function is still inconsistent. Some nights everything works perfectly. Other nights, nothing. You can't find the pattern. You've changed every variable you can think of and the results are still unpredictable.\n\nThat's the optimizer's frustration. You're doing everything right and the outcome doesn't match the input.\n\nHere's what's usually missing. Vascular regeneration.\n\nTRT fixes the hormonal component. Testosterone improves libido, energy, muscle mass, motivation. But it doesn't repair damaged blood vessels. It doesn't reverse endothelial dysfunction. It doesn't increase nitric oxide production at the cellular level.\n\nSupplements support the system. L-arginine and L-citrulline are nitric oxide precursors. They give your body the raw materials to produce NO. But if the endothelial cells that manufacture nitric oxide are senescent or damaged, more raw materials doesn't solve the problem. It's like adding more fuel to an engine with a broken fuel pump.\n\nPeptides modulate signaling pathways. PT-141 works on melanocortin receptors to increase arousal. BPC-157 promotes healing. But neither rebuilds vascular infrastructure. They optimize what's already there. They don't create new capacity.\n\nThe missing piece is neovascularization. New blood vessel formation. More endothelial cells producing more nitric oxide. That's what actually changes the ceiling.\n\nAnd the only intervention proven to trigger neovascularization in penile tissue is low-intensity shockwave therapy.\n\nThe research started in Israel. 2013. Yoram Vardi's team at Rambam Medical Center published the first controlled study. Low-intensity extracorporeal shockwave therapy applied to penile tissue at specific frequencies triggered measurable neovascularization.\n\nThe mechanism is called mechanotransduction. Shockwave pressure creates controlled microtrauma in blood vessel walls. The body interprets this as injury and responds by releasing vascular endothelial growth factor, VEGF. VEGF signals the formation of new capillaries, new blood vessels, new endothelial cells.\n\nYou're not improving the function of existing vessels. You're building new ones.\n\nSubsequent studies confirmed the effect. 2016 meta-analysis in the Journal of Sexual Medicine. 14 trials, over 800 men. Consistent results. Shockwave therapy improved erectile function scores, increased spontaneous erections, and reduced PDE5 inhibitor dependence.\n\nThe Newman ApexDrive Pro is an acoustic wave therapy device calibrated to 0.09 mJ per square millimeter, 120 pulses per minute. The same specs used in the Israeli research. Not close. Exact.\n\nFifteen minutes, three times per week. That's the protocol. No clinic. No appointments. No $18,000 bill.\n\nThe ApexDrive Pro costs $69. Not $3,000. Not $879 like the Phoenix. Not $500 per session at a clinic. $69, one-time purchase.\n\n90-day money-back guarantee. Over 100,000 men have used this.\n\n👉 https://trynewman.com/pages/men-s-health-adv",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 1,
+    "start_date": "2026-05-23",
+    "countries": [
+      "US",
+      "CA",
+      "NZ"
+    ],
+    "creative_file": "creative.jpg",
+    "has_thumbnail": false,
+    "body_len": 4578,
+    "body_template": "long-form"
+  },
+  {
+    "slug": "04-video-976131",
+    "n": "04",
+    "ad_id": "facebook_2570884339976131",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by 10,000 confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1768695177694",
+    "cta": "LEARN MORE",
+    "days_running": 84,
+    "start_date": "2026-03-01",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "05-image-911111",
+    "n": "05",
+    "ad_id": "facebook_1644418599911111",
+    "page": "Newman - King Maker",
+    "kind": "image",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2025 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "SHOP NOW",
+    "days_running": 100,
+    "start_date": "2026-02-13",
+    "countries": [
+      "US",
+      "CA",
+      "AU"
+    ],
+    "creative_file": "creative.jpg",
+    "has_thumbnail": false,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "06-video-655113",
+    "n": "06",
+    "ad_id": "facebook_992691706655113",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 8,
+    "start_date": "2026-05-16",
+    "countries": [
+      "US",
+      "CA",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "07-video-337915",
+    "n": "07",
+    "ad_id": "facebook_1295325609337915",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 8,
+    "start_date": "2026-05-16",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "08-video-920348",
+    "n": "08",
+    "ad_id": "facebook_978219764920348",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 8,
+    "start_date": "2026-05-16",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "09-video-109127",
+    "n": "09",
+    "ad_id": "facebook_1282548910109127",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 23,
+    "start_date": "2026-05-01",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "10-image-680002",
+    "n": "10",
+    "ad_id": "facebook_1366395018680002",
+    "page": "Newman - King Maker",
+    "kind": "image",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 8,
+    "start_date": "2026-05-16",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.jpg",
+    "has_thumbnail": false,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "11-video-120967",
+    "n": "11",
+    "ad_id": "facebook_2008391093120967",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 8,
+    "start_date": "2026-05-16",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "12-image-879379",
+    "n": "12",
+    "ad_id": "facebook_1357876892879379",
+    "page": "Newman - King Maker",
+    "kind": "image",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 8,
+    "start_date": "2026-05-16",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.jpg",
+    "has_thumbnail": false,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "13-video-970910",
+    "n": "13",
+    "ad_id": "facebook_1561496118970910",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 8,
+    "start_date": "2026-05-16",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "14-image-965340",
+    "n": "14",
+    "ad_id": "facebook_996741119965340",
+    "page": "Newman - King Maker",
+    "kind": "image",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "SHOP NOW",
+    "days_running": 41,
+    "start_date": "2026-04-13",
+    "countries": [],
+    "creative_file": "creative.jpg",
+    "has_thumbnail": false,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "15-video-646662",
+    "n": "15",
+    "ad_id": "facebook_2220945618646662",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 5,
+    "start_date": "2026-05-19",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "16-video-039684",
+    "n": "16",
+    "ad_id": "facebook_1800325258039684",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 8,
+    "start_date": "2026-05-16",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "17-image-141946",
+    "n": "17",
+    "ad_id": "facebook_975665808141946",
+    "page": "Newman - King Maker",
+    "kind": "image",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "SHOP NOW",
+    "days_running": 45,
+    "start_date": "2026-04-09",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.jpg",
+    "has_thumbnail": false,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "18-video-465483",
+    "n": "18",
+    "ad_id": "facebook_1941882816465483",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 8,
+    "start_date": "2026-05-16",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "19-video-857067",
+    "n": "19",
+    "ad_id": "facebook_965500532857067",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by 100,000 confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 5,
+    "start_date": "2026-05-19",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "20-image-633923",
+    "n": "20",
+    "ad_id": "facebook_1436492334633923",
+    "page": "Newman - King Maker",
+    "kind": "image",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2025 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1764344778199",
+    "cta": "SHOP NOW",
+    "days_running": 126,
+    "start_date": "2026-01-18",
+    "countries": [
+      "US",
+      "CA",
+      "AU"
+    ],
+    "creative_file": "creative.jpg",
+    "has_thumbnail": false,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "21-image-715301",
+    "n": "21",
+    "ad_id": "facebook_893792673715301",
+    "page": "Newman - King Maker",
+    "kind": "image",
+    "headline": "ED Be Gone in 2026 🔥",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Here are 2 reasons there's never been a better time to try ApexDrive Pro:\n✅ Free shipping + bonus gifts included\n✅ 90-day money-back guarantee on every order\nThat means zero risk to get started — and if it's not the right fit, no worries.\nBacked by real science and trusted by over 50,000 men worldwide, our wellness devices are built to support how you feel and live every day.\nTap Shop Now and start feeling like yourself again.",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "SHOP NOW",
+    "days_running": 31,
+    "start_date": "2026-04-23",
+    "countries": [],
+    "creative_file": "creative.jpg",
+    "has_thumbnail": false,
+    "body_len": 430,
+    "body_template": "2-reasons"
+  },
+  {
+    "slug": "22-video-172839",
+    "n": "22",
+    "ad_id": "facebook_1228837629172839",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by 100,000 confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 5,
+    "start_date": "2026-05-19",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "23-video-585162",
+    "n": "23",
+    "ad_id": "facebook_2258219014585162",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 8,
+    "start_date": "2026-05-16",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "24-video-261496",
+    "n": "24",
+    "ad_id": "facebook_1159972846261496",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 8,
+    "start_date": "2026-05-16",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "25-image-922194",
+    "n": "25",
+    "ad_id": "facebook_1512720206922194",
+    "page": "Newman - King Maker",
+    "kind": "image",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 15,
+    "start_date": "2026-05-09",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.jpg",
+    "has_thumbnail": false,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "26-image-146014",
+    "n": "26",
+    "ad_id": "facebook_2430185174146014",
+    "page": "Newman - King Maker",
+    "kind": "image",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 8,
+    "start_date": "2026-05-16",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.jpg",
+    "has_thumbnail": false,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "27-video-826182",
+    "n": "27",
+    "ad_id": "facebook_1310847277826182",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 8,
+    "start_date": "2026-05-16",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "28-image-402084",
+    "n": "28",
+    "ad_id": "facebook_905228912402084",
+    "page": "Newman - King Maker",
+    "kind": "image",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by 10,000 confident men!",
+    "body": "Your go-to men's health device for 2025 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1768695177694",
+    "cta": "SHOP NOW",
+    "days_running": 103,
+    "start_date": "2026-02-10",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.jpg",
+    "has_thumbnail": false,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "29-video-328379",
+    "n": "29",
+    "ad_id": "facebook_945085058328379",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 16,
+    "start_date": "2026-05-08",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  },
+  {
+    "slug": "30-video-301318",
+    "n": "30",
+    "ad_id": "facebook_1966472387301318",
+    "page": "Newman - King Maker",
+    "kind": "video",
+    "headline": "ED Be Gone | Confidence Restored!",
+    "description": "Trusted by a thousand confident men!",
+    "body": "Your go-to men's health device for 2026 🔥\n✅ Medical-Inspired Wave Therapy\n✅ Tackle ED Naturally\n✅ \"Confidence Restored\" Guarantee\nClick Shop Now to claim Free Gifts & Free Shipping!",
+    "landing_url": "https://trynewman.com/pages/men-s-health-adv?_ab=0&key=1769798505212",
+    "cta": "LEARN MORE",
+    "days_running": 8,
+    "start_date": "2026-05-16",
+    "countries": [
+      "US",
+      "CA",
+      "AU",
+      "NZ"
+    ],
+    "creative_file": "creative.mp4",
+    "has_thumbnail": true,
+    "body_len": 182,
+    "body_template": "standard"
+  }
+];
+
+const grid = document.getElementById('grid');
+const escapeHtml = (s) => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+
+ADS.forEach((ad, idx) => {
+  const card = document.createElement('article');
+  card.className = 'card' + (ad.body_template === 'long-form' ? ' long-form' : '');
+  card.dataset.kind = ad.kind;
+  card.dataset.template = ad.body_template;
+  card.dataset.days = ad.days_running;
+
+  const thumbSrc = ad.has_thumbnail ? `${ad.slug}/thumbnail.jpg` : `${ad.slug}/${ad.creative_file}`;
+  const isVideo = ad.kind === 'video';
+  const mediaHtml = isVideo
+    ? `<div class="media" data-n="${ad.n}">
+         <img class="thumb-img" src="${thumbSrc}" alt="Ad ${ad.n}" loading="lazy">
+         <video preload="none" controls playsinline><source src="${ad.slug}/${ad.creative_file}" type="video/mp4"></video>
+         <div class="play-icon">▶</div>
+       </div>`
+    : `<div class="media static" data-n="${ad.n}">
+         <img class="creative-img" src="${ad.slug}/${ad.creative_file}" alt="Ad ${ad.n}" loading="lazy">
+       </div>`;
+
+  const templateChip = ad.body_template === 'long-form'
+    ? '<span class="chip template-long">★ LONG-FORM</span>'
+    : ad.body_template === '2-reasons'
+    ? '<span class="chip template-2reasons">2-Reasons</span>'
+    : '';
+
+  const countryStr = (ad.countries || []).join(' · ') || 'All';
+
+  card.innerHTML = `
+    <div class="num">#${ad.n}</div>
+    <div class="badge-top-right ${ad.kind}">${ad.kind === 'video' ? '📹 VIDEO' : '🖼 IMAGE'}</div>
+    ${mediaHtml}
+    <div class="body">
+      <div class="meta-row">
+        <span class="chip page">${escapeHtml(ad.page)}</span>
+        <span class="chip status">● Active</span>
+        <span class="chip days">${ad.days_running}d running</span>
+        <span class="chip cta">${escapeHtml(ad.cta)}</span>
+        ${templateChip}
+        <span class="countries">${countryStr}</span>
+      </div>
+
+      <div class="field headline">
+        <div class="field-label">Headline <button class="copy-btn" data-copy-target="h${idx}">Copy</button></div>
+        <div class="field-value" id="h${idx}">${escapeHtml(ad.headline)}</div>
+      </div>
+
+      <div class="field description">
+        <div class="field-label">Description (link description) <button class="copy-btn" data-copy-target="d${idx}">Copy</button></div>
+        <div class="field-value" id="d${idx}">${escapeHtml(ad.description)}</div>
+      </div>
+
+      <div class="field primary-text">
+        <div class="field-label">Primary Text (${ad.body.length} chars) <button class="copy-btn" data-copy-target="p${idx}">Copy</button></div>
+        <div class="field-value" id="p${idx}">${escapeHtml(ad.body)}</div>
+        ${ad.body.length > 400 ? '<button class="toggle-btn" data-toggle="p'+idx+'">Show more ↓</button>' : ''}
+      </div>
+
+      <div class="field landing">
+        <div class="field-label">Landing URL <button class="copy-btn" data-copy-target="l${idx}">Copy</button></div>
+        <div class="field-value" id="l${idx}">${escapeHtml(ad.landing_url)}</div>
+      </div>
+
+      <div class="actions">
+        <a class="view-landing" href="${escapeHtml(ad.landing_url)}" target="_blank" rel="noopener">→ View landing</a>
+        <a class="open-fb-lib" href="https://www.facebook.com/ads/library/?id=${ad.ad_id.replace('facebook_','')}" target="_blank" rel="noopener">Open in Meta Ad Library</a>
+      </div>
+    </div>
+  `;
+
+  grid.appendChild(card);
+});
+
+// Click-to-play video
+grid.addEventListener('click', (e) => {
+  const media = e.target.closest('.media');
+  if (!media || media.classList.contains('static')) return;
+  const card = media.closest('.card');
+  if (card.classList.contains('playing')) return;
+  media.classList.add('playing');
+  card.classList.add('playing');
+  const v = media.querySelector('video');
+  if (v) { v.currentTime = 0; v.play(); }
+});
+
+// Copy buttons
+grid.addEventListener('click', (e) => {
+  const btn = e.target.closest('.copy-btn');
+  if (!btn) return;
+  e.stopPropagation();
+  const target = document.getElementById(btn.dataset.copyTarget);
+  if (!target) return;
+  navigator.clipboard.writeText(target.innerText).then(() => {
+    btn.textContent = '✓ Copied';
+    btn.classList.add('copied');
+    setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('copied'); }, 1500);
+  });
+});
+
+// Expand/collapse primary text
+grid.addEventListener('click', (e) => {
+  const btn = e.target.closest('.toggle-btn');
+  if (!btn) return;
+  e.stopPropagation();
+  const target = document.getElementById(btn.dataset.toggle);
+  target.classList.toggle('expanded');
+  btn.textContent = target.classList.contains('expanded') ? 'Show less ↑' : 'Show more ↓';
+});
+
+// Filters
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const f = btn.dataset.f;
+    document.querySelectorAll('.card').forEach(c => {
+      let show = true;
+      if (f === 'all') show = true;
+      else if (f === 'video' || f === 'image') show = c.dataset.kind === f;
+      else if (f === 'long-form' || f === '2-reasons' || f === 'standard') show = c.dataset.template === f;
+      else if (f === 'longrunning') show = parseInt(c.dataset.days) >= 30;
+      c.style.display = show ? '' : 'none';
+    });
+  });
+});
+</script>
+
+</body>
+</html>
